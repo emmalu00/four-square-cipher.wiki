@@ -1,0 +1,3 @@
+In cryptography, plain text is the original message and cipher text is the encrypted message. A cipher is an algorithm that converts plain text into cipher text.
+
+The four-square cipher is a symmetric encryption technique invented by the French cryptographer Felix Delastelle. The technique encrypts pairs of letters (digraphs), and thus falls into a category of ciphers known as polygraphic substitution ciphers. Click [here] for more information.
