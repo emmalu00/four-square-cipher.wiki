@@ -1,4 +1,4 @@
-The **_Square_** class is a model class. The square class represents one of the 5x6 matrices. It will have a 5x6 array of characters as an instance variable. It will also have three constructors – two for creating _plain1_ and _plain2_ that fills the matrices with all the letters of the alphabet and one for creating _cipher1_ and _cipher2_ that takes in the key and initializes the matrix as discussed in the background section. 
+The **_Square_** class is a model class. This class class represents one of the 5x6 matrices. It will have a 5x6 array of characters as an instance variable. It will also have three constructors – two for creating _plain1_ and _plain2_ that fills the matrices with all the letters of the alphabet and one for creating _cipher1_ and _cipher2_ that takes in the key and initializes the matrix as discussed in the background section. 
 
 ### `getChar(int r, int c)`
 takes a row and column and returns the character at that position in the matrix
