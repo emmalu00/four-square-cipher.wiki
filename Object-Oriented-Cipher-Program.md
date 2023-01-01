@@ -34,7 +34,7 @@ When this process is repeated for every pair of characters in “ BWLHJNJFIV”,
 
 
 ## Project Description
-This program uses object-oriented programming to implement a four-square cipher algorithm. The user is asked for both keys and whether they want to encrypt or decrypt. If the user wants to encrypt, the user is asked for the original message and then the encrypted result is displayed. If the user wants to decrypt, the user is asked for the original message and then the decrypted result is displayed. All spaces are removed from the input string for both keys and the message. The user may enter a message with an even or odd amount of characters. Additionally, the user may enter messages with spaces, and with upper and lowercase characters. This program contains four classes, which include the Square class, the Cipher class, the IO class, and the Project8 class.
+This program uses object-oriented programming to implement a four-square cipher algorithm. The user is asked for both keys and whether they want to encrypt or decrypt. If the user wants to encrypt, the user is asked for the original message and then the encrypted result is displayed. If the user wants to decrypt, the user is asked for the original message and then the decrypted result is displayed. All spaces are removed from the input string for both keys and the message. The user may enter a message with an even or odd amount of characters. Additionally, the user may enter messages with spaces, and with upper and lowercase characters. This program contains four classes and implements MVC architecture. The Square and Cipher classes are both model classes. The IO class acts as the view, and the Project 8 class is the controller.
 
 
 
