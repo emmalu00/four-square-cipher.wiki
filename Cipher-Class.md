@@ -1,0 +1,1 @@
+The **_Cipher_** class is a model class. The Cipher class handles encryption and decryption.
