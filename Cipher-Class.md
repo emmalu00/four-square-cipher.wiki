@@ -1,1 +1,1 @@
-The **_Cipher_** class is a model class. This class handles encryption and decryption. It also contains 
+The **_Cipher_** class is a model class. This class handles encryption and decryption. It also contains four _Square_ objects as instance variables, which will be called _plain1_, _plain2_, _cipher1_, and _cipher2_. It will contain a constructor that takes in the two keys and creates (instantiates) the four Square 
