@@ -1,1 +1,0 @@
-The **_Project8_** class acts as the controller. This class contains only a main method and handles all of the main logic in the program. It creates an _IO_ object and a _Cipher_ object. It calls methods in _IO_ to get input and display results, and will call methods in _Cipher_ to complete the encryption and decryption. 
