@@ -33,7 +33,7 @@ Decryption works in the same manner as encryption, but backwards. To _decrypt_ �
 
 When this process is repeated for every pair of characters in “ BWLHJNJFIV”, we get the encrypted message “HELLOWORLD”.
 
-#### Encryption and Dec
+### Visualization
 > <img width="900" alt="Screen Shot 2023-08-14 at 12 45 05 PM" src="https://github.com/emmalu00/four-square-cipher/assets/106994328/b215f3cb-505b-4425-aa9d-134c484eb26e"> 
 
 > <img width="900" alt="Screen Shot 2023-08-14 at 12 45 54 PM" src="https://github.com/emmalu00/four-square-cipher/assets/106994328/5a95a846-125d-4cb8-83cd-71341d8c65b4">
