@@ -7,7 +7,7 @@ This program uses object-oriented programming to implement a four-square cipher 
 <img width="373" alt="Screen Shot 2023-08-14 at 1 11 58 PM" src="https://github.com/emmalu00/four-square-cipher/assets/106994328/40ee75f0-ef6c-4c20-9bc9-1c9aa716b298">
 <img width="375" alt="Screen Shot 2023-08-14 at 1 13 22 PM" src="https://github.com/emmalu00/four-square-cipher/assets/106994328/c249c31b-94bf-4fed-b265-4116d20a69cd">
 
-To understand how encryption and decryption work, see the [home page](https://github.com/emmalu00/four-square-cipher/wiki).
+To understand how encryption and decryption work, see the [Background](https://github.com/emmalu00/four-square-cipher/wiki) page.
 
 * The user may enter messages with even or odd number of characters.
 * The user may enter messages with spaces, or uppercase or lowercase letters.
