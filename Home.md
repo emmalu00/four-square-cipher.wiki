@@ -17,11 +17,11 @@ To understand how encryption and decryption work, see the [home page](https://gi
 ### Running the Program
 The program must run through the command line with the format:
 
-> `javac CipherMain.java`
+`javac CipherMain.java`
 
 followed by:
 
-> `java CipherMain`
+`java CipherMain`
 
 All spaces are removed from the input string for both keys and the message. The user may enter a message with an even or odd amount of characters. Additionally, the user may enter messages with spaces, and with upper and lowercase characters. This program contains four classes and implements MVC architecture. The Square and Cipher classes are both model classes. The IO class acts as the view, and the Project 8 class is the controller.
 
