@@ -9,17 +9,16 @@ This program uses object-oriented programming to implement a four-square cipher 
 
 To understand how encryption and decryption work, see the [home page](https://github.com/emmalu00/four-square-cipher/wiki).
 
-#### Other specifications
 * The user may enter messages with even or odd number of characters.
 * The user may enter messages with spaces, or uppercase or lowercase letters.
 * All spaces are removed from all input strings before encryption or decryption.
 
 ### Running the Program
-The program must run through the command line with the format:
+The program must be compiled through the command line with the following statement:
 
 `javac CipherMain.java`
 
-followed by:
+The program must then be run through the command line with the following statement:
 
 `java CipherMain`
 
