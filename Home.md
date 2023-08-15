@@ -22,8 +22,6 @@ The program must then be run through the command line with the following stateme
 
 `java CipherMain`
 
-All spaces are removed from the input string for both keys and the message. The user may enter a message with an even or odd amount of characters. Additionally, the user may enter messages with spaces, and with upper and lowercase characters. This program contains four classes and implements MVC architecture. The Square and Cipher classes are both model classes. The IO class acts as the view, and the Project 8 class is the controller.
-
 ## Software Architecture
 
 ![Blank diagram-2](https://github.com/emmalu00/four-square-cipher/assets/106994328/a2e3e7c4-78c8-4c2f-824b-dd29661ef45a)
